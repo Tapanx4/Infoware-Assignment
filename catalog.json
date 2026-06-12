@@ -1,0 +1,43 @@
+{
+  "plans": [
+    {
+      "name": "Starter",
+      "price": "$49/mo",
+      "features": [
+        "5 users",
+        "API access",
+        "email support",
+        "Basic usage analytics dashboard",
+        "Standard security compliance"
+      ],
+      "description": "Ideal for small teams and startups looking to integrate basic AI messaging capabilities."
+    },
+    {
+      "name": "Growth",
+      "price": "$199/mo",
+      "features": [
+        "25 users",
+        "webhooks",
+        "priority support",
+        "Advanced API access with higher rate limits",
+        "Comprehensive analytics and metrics reporting",
+        "Custom domain mapping"
+      ],
+      "description": "Designed for scaling companies needing custom integrations, webhooks, and priority response times."
+    },
+    {
+      "name": "Enterprise",
+      "price": "$499/mo",
+      "features": [
+        "unlimited users",
+        "SSO",
+        "audit logs",
+        "SLA",
+        "24/7 dedicated support phone line",
+        "Custom LLM fine-tuning options",
+        "HIPAA and SOC2 compliance packages"
+      ],
+      "description": "Built for large organizations requiring enterprise-grade security (SSO, audit logs), guaranteed SLAs, and unlimited scale."
+    }
+  ]
+}
